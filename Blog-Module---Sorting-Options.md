@@ -1476,8 +1476,3 @@ At this point, when you will add a new Blog module you will have 2 new options:
 
 - choose the sort option: by title or by publish date
 - choose the sorting order: ASC or DESC
-
-
-
-Thank you in advance.
-Best Regards.

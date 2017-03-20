@@ -22,7 +22,7 @@ Follow this steps to activate it:
 ### Create necessary Files
 
 If you are going to use my child theme, you need to login to FTP server using a client like Filezilla, and navigate to wp-content/themes/DiviChild/custom-modules, and create a new file called **cgm.php** and place this code inside:
-```
+```php
 <?php
 /*Gallery Module :: Slider Layout :: With Image Caption*/
 class WPC_ET_Builder_Module_Gallery extends ET_Builder_Module {
@@ -526,7 +526,7 @@ class WPC_ET_Builder_Module_Gallery extends ET_Builder_Module {
 ### Load the new custom module to your theme
 
 In the `functions.php` of your child theme add this code:
-```
+```php
 /*============================================
 Loading the Custom Module into child theme
 =============================================*/
@@ -545,7 +545,7 @@ add_action('wp', 'divi_child_theme_setup', 9999);
 ### Custom Styling
 
 The last step is to add this CSS code to `style.css` file of your child theme:
-```
+```css
 .et_pb_gallery .wpc-image-caption {
 	display: none;
 }

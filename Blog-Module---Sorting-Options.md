@@ -21,7 +21,7 @@ Follow this steps to activate it:
 #### B.1 
 If you are going to use my child theme, you need to login to FTP server using a client like Filezilla, and navigate to `wp-content/themes/DiviChild/custom-modules`, and create a new file called **cbm.php** and place this PHP code inside:
 
-```
+```php
 <?php
 class WPC_ET_Builder_Module_Blog extends ET_Builder_Module {
 	function init() {
@@ -1129,7 +1129,7 @@ class WPC_ET_Builder_Module_Blog extends ET_Builder_Module {
 ```
 #### B.2 Next in the `functions.php` of your child theme add this PHP code:
 
-```
+```php
 /*============================================
 Loading the Custom Module into child theme
 =============================================*/

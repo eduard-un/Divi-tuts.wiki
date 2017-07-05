@@ -5,7 +5,7 @@ Clicking on a Blurb Module, will scroll to an accordion element and open it.
 - each blurb module should have a css class of `wpc-blurb`
 - the accordion element should have a CSS Id of `wpc-acc`
 
-In [b]Divi ➟ Theme Options ➟ Integration tab ➟ Add code to the < head > of your blog:[/b] add this Js code:
+In **Divi ➟ Theme Options ➟ Integration tab ➟ Add code to the < head > of your blog**: add this Js code:
 ```js
 (function($) {
 	$(document).ready(function() {
@@ -29,3 +29,5 @@ In [b]Divi ➟ Theme Options ➟ Integration tab ➟ Add code to the < head > of
 	});
 })(jQuery)
 ```
+
+Don't forget to wrap the above Js code into `<script></script>`.

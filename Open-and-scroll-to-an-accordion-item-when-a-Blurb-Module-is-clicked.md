@@ -31,3 +31,5 @@ In **Divi ➟ Theme Options ➟ Integration tab ➟ Add code to the < head > of 
 ```
 
 Don't forget to wrap the above Js code into `<script></script>`.
+
+Demo page: [Open and scroll to an accordion](http://divi.wordpress-corner.com/duoo/)

@@ -12,7 +12,7 @@ In `Divi > Theme Options > Integration tab > Add code to the < head > of your bl
 (function($) {
 	$(document).ready(function() {
 		function changeHeader(){
-			return screen.width < 981 ? $('body').removeClass('et_header_style_split').addClass('et_header_style_left') : $('body').removeClass('et_header_style_left').addClass('et_header_style_split');
+			return window.innerWidth < 981 ? $('body').removeClass('et_header_style_split').addClass('et_header_style_left') : $('body').removeClass('et_header_style_left').addClass('et_header_style_split');
 		}
 		changeHeader();
 	});
